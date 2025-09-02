@@ -1,0 +1,41 @@
+<-- Iniciamos con "html : 5" -->
+
+--- REGISTRO ---
+
+- Creamos una nueva terminal y la ponemos con Bash.
+- Configuramos el nombre con = git config --global user.name "Nombre y Apellido".
+- Configuramos el email con = git config --global user.email "Correo Electrónico".
+- Ponemos el comando "ls" para verificar las carpetas. 
+- Iniciamos el repositorio Git con el comando = git init (Se hace cada vez para cada repositorio).
+- Si está todo correcto nos deberia de salir "master" al lado de la escritura del comando.
+- Ponemos el comando = git status (Vemos que estamos en el primer stage). 
+- Si deseamos cambiar el nombre de la rama principal ponemos el comando = git branch -m master main .
+
+--- CREACIÓN DEL PRIMER COMMIT ---
+
+- Agregamos con = git add . 
+- Agregamos el primer punto en la rama "main" con = git commit -m "First commit"
+
+--- CREACIÓN DE UNA SEGUNDA RAMA ---
+
+- Ingresamos el comando = git branch develop (Es en la que se puede desarrollar para no afectar la rama principal).
+- Podemos visualizar las ramas con el comando = git branch -v
+- Para cambiarnos de rama ponemos el comando = git checkout develop 
+
+--- VISUALIZACIÓN DE INICIO ---
+
+- Introducimos el comando = git log
+- Allí nos muestra el autor, el código del commit, la fecha.
+
+--- MODIFICACIÓN DE LA PÁGINA  ---
+
+- Cambiamos el titulo, ponemos un cuerpo = <h1> "Nombre"
+- Guardamos con = git add . y despúes con = git status 
+
+--- CREAMOS UN SEGUNDO COMMIT EN LA RAMA DEVELOP (RAMA 2) ---
+
+- Agregamos con = git add . y luego = git commit -m "Second commit"
+- Podemos visualizar con = git log, que tenemos un segundo commit, que es el head de la rama develop.
+- Podemos crear más líneas agregándolas al código. 
+
+CLASE 1 FINALIZADA +
